@@ -102,7 +102,7 @@ nav a.home{font-family:"Archivo Black",sans-serif;font-weight:400;color:var(--re
   <div class="cue" aria-hidden="true">Scroll for the trip</div>
 </header>
 <script>if(matchMedia("(max-width: 700px)").matches)document.querySelector(".hero svg.scene").setAttribute("preserveAspectRatio","xMaxYMax slice")</script>
-<nav aria-label="Sections"><div class="scroll"><a class="home" href="#top">Wales 2027</a><a href="#gift">Your gift</a><a href="#house">The house</a><a href="#plan">The plan</a><a href="#places">Place guide</a><a href="#parking">Parking</a><a href="#zip">Zip lines</a><a href="#crabbing">Crabbing</a><a href="#tees">T-shirts</a><a href="#book">Checklist</a></div></nav>
+<nav aria-label="Sections"><div class="scroll"><a class="home" href="#top">Wales 2027</a><a href="#gift">Your gift</a><a href="#house">The house</a><a href="#area">The area</a><a href="#travel">Getting there</a><a href="#plan">The plan</a><a href="#places">Place guide</a><a href="#parking">Parking</a><a href="#zip">Zip lines</a><a href="#crabbing">Crabbing</a><a href="#tees">T-shirts</a><a href="#book">Checklist</a></div></nav>
 
 <style>
 #gift{background:var(--red);color:#fff}
@@ -124,7 +124,7 @@ nav a.home{font-family:"Archivo Black",sans-serif;font-weight:400;color:var(--re
     <p class="kick">Your Christmas present</p>
     <h2>Grandmama and Bampy, this one's on us</h2>
     <p class="big">£0 to pay</p>
-    <p class="lede">Robbie and Linz have it all covered: the cottage, every ticket, every meal out, the food shop and every car park. Leave your purse and wallet in the car. Just bring yourselves, comfy shoes and something to wear in the hot tub.</p>
+    <p class="lede">Robbie and Linz have it all covered: the cottage, every ticket, every meal out and every car park. Leave your purse and wallet in the car. Just bring yourselves, comfy shoes and something to wear in the hot tub.</p>
   </div>
   <div>
     <ul class="inc" id="inclist"></ul>
@@ -182,16 +182,107 @@ nav a.home{font-family:"Archivo Black",sans-serif;font-weight:400;color:var(--re
       <div><b>10am</b><small>Check out, Fri 28 May</small></div>
       <div><b>3 bedrooms</b><small>2 king, 1 large double</small></div>
       <div><b>6-person</b><small>Covered hot tub in the garden</small></div>
-      <div><b>15 min walk</b><small>Pensarn Beach and Gwrych Castle</small></div>
+      <div><b>20 min walk</b><small>Pensarn Beach and the prom</small></div>
       <div><b>Free</b><small>Garage parking on site</small></div>
     </div>
     <p class="pbox"><b>Parking:</b> free, in the garage on site, so the car is off the road all week. If two cars come, we'll ask Emily where the second one should go before we arrive.</p>
-    <p><b>Where:</b> Groes Lwyd, Abergele. The full address and directions are in the Airbnb booking. Tesco Superstore is round the corner.</p>
+    <p><b>Where:</b> Groes Lwyd, Abergele. The full address and directions are in the Airbnb booking.</p>
     <p class="note"><b>Pack these.</b> The listing says "essentials" aren't supplied and there's no shampoo, so bring toilet roll, hand soap, shampoo and bath towels unless Emily says otherwise. Bed linen, shower gel, hairdryer, washer and a drying rack are there.</p>
   </div>
   <div>
     <div class="gal" id="gal" tabindex="0" aria-label="Cottage photos"></div>
     <div class="galnav"><button id="gp" aria-label="Previous photo">&#8592;</button><button id="gn" aria-label="Next photo">&#8594;</button></div>
+  </div>
+</div></section>
+
+<style>
+#area{background:var(--bg)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 40px}
+.why div{background:var(--panel);border-radius:16px;padding:18px;border-top:5px solid var(--c)}
+.why h3{font-size:20px;margin-bottom:6px}.why p{margin:0;font-size:15px;color:var(--soft)}
+.reach{background:var(--panel);border-radius:18px;padding:clamp(16px,3vw,28px);margin:0 0 40px}
+.reach h3{font-size:22px;margin:0 0 4px}.reach .lg{font-size:14px;color:var(--soft);margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.reach .lg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bar{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr);gap:12px;align-items:center;margin:8px 0;font-size:15px}
+.bar span{display:block;height:26px;border-radius:6px;background:var(--c);color:#fff;font-weight:700;font-size:13px;line-height:26px;padding-left:8px;white-space:nowrap;min-width:max-content;transform-origin:left}
+.walks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.walks li{background:var(--panel);border-radius:14px;padding:16px 16px 16px 92px;position:relative;min-height:84px}
+.walks li b.w{position:absolute;left:14px;top:16px;width:64px;text-align:center;font-family:"Archivo Black",sans-serif;font-size:22px;line-height:1;color:var(--c)}
+.walks li b.w small{display:block;font:700 12px "DM Sans",sans-serif;color:var(--soft);margin-top:4px}
+.walks h3{font-size:19px;margin:0 0 4px}.walks p{margin:0;font-size:15px;color:var(--soft)}.walks a{font-size:14px;font-weight:700;color:var(--red)}
+@media(max-width:860px){.why,.walks{grid-template-columns:1fr}}
+@media(max-width:520px){.bar{grid-template-columns:118px minmax(0,1fr);font-size:14px}}
+#travel{background:var(--slate);color:#fff}
+#travel .lede{color:#c9d5dc}#travel .kick{color:#ffd59a}
+.trav{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.route svg{width:100%;height:auto;display:block}
+.tfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 22px}
+.tfacts div{background:rgba(255,255,255,.08);border-radius:12px;padding:12px}
+.tfacts b{display:block;font-family:"Archivo Black",sans-serif;font-size:24px;line-height:1.1}.tfacts small{color:#c9d5dc}
+.stops{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.stops li{background:rgba(255,255,255,.08);border-radius:12px;padding:12px 14px;font-size:15px;border-left:5px solid var(--c)}
+.stops li b{display:block;font-size:16px}.stops li span{color:#c9d5dc}
+#travel .sowhat{color:#ffd59a}
+@media(max-width:860px){.trav{grid-template-columns:1fr}}
+@media(max-width:520px){.tfacts{grid-template-columns:1fr}}
+</style>
+
+<section class="band" id="area"><div class="wrap">
+  <p class="kick">Why here</p>
+  <h2>Why Abergele?</h2>
+  <p class="lede">An old market town with the sea at the bottom of the road and Gwrych Castle on the wooded hill behind. The cottage sits on Groes Lwyd, one of the old lanes in the middle of town, so the pub, the shops and the church are on the doorstep and the beach is a stroll away.</p>
+  <div class="why">
+    <div style="--c:var(--animals)"><h3>Close to everything</h3><p>The zoo is 15 minutes away, Conwy 20 and the zip lines about 40. Nobody spends the holiday stuck in the car.</p></div>
+    <div style="--c:var(--seaside)"><h3>Walk out of the door</h3><p>No need to drive for the beach, the prom, a park or the Harp. Cars stay in the garage on the quiet evenings.</p></div>
+    <div style="--c:var(--food)"><h3>A proper base</h3><p>Three bedrooms, a big kitchen for the picnics and teas, and a covered hot tub for six for when the boys are finally worn out.</p></div>
+  </div>
+
+  <div class="reach">
+    <h3>How far is everything by car?</h3>
+    <p class="lg"><span><i style="background:var(--castle)"></i>Castle</span><span><i style="background:var(--animals)"></i>Animals</span><span><i style="background:var(--seaside)"></i>Seaside</span><span><i style="background:var(--adv)"></i>Adventure</span></p>
+    <div id="bars"></div>
+    <p class="sowhat">So what: the longest drive of the week is about 40 minutes, and it's only once.</p>
+  </div>
+
+  <h3 style="font-size:24px;margin:0 0 14px">On foot from the cottage</h3>
+  <ul class="walks" id="walks"></ul>
+  <p class="note" style="margin-top:16px">Walking times are rough guides from the middle of town, at a family pace.</p>
+</div></section>
+
+<section class="band" id="travel"><div class="wrap trav">
+  <div>
+    <p class="kick">Getting there</p>
+    <h2>From Holt House to the seaside</h2>
+    <p class="lede">About 105 miles from home in Sheffield. With no hold-ups it's a little over two hours, so leaving about 9.30am gets us there in time for a cream tea before the 3pm check-in.</p>
+    <div class="tfacts">
+      <div><b>~105</b><small>miles each way</small></div>
+      <div><b>2&frac14;&ndash;2&frac34;</b><small>hours, traffic depending</small></div>
+      <div><b>J24</b><small>A55 exit for Abergele</small></div>
+    </div>
+    <p><b>The route.</b> Over the Peak and round the south of Manchester to the M56, past Chester and into Wales on the A55 North Wales Expressway. Then it's straight along the coast to junction 24. Sat nav will pick the quickest way on the day.</p>
+    <p class="sowhat">So what: once we're on the A55 it's one road all the way, with the sea on the right.</p>
+  </div>
+  <div>
+    <div class="route" aria-hidden="true">
+      <svg viewBox="0 0 600 260">
+        <path d="M560 70 C500 60 470 120 420 110 S330 130 300 150 S200 170 150 175 S70 180 40 140" fill="none" stroke="#ffd59a" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" id="rline"/>
+        <g font-family="DM Sans,sans-serif" font-weight="700" font-size="17" fill="#fff">
+          <circle cx="560" cy="70" r="10" fill="#d7263d"/><text x="530" y="45">Home</text>
+          <circle cx="420" cy="110" r="6" fill="#fff"/><text x="385" y="95" font-size="14" fill="#c9d5dc">Manchester (M60)</text>
+          <circle cx="300" cy="150" r="6" fill="#fff"/><text x="268" y="185" font-size="14" fill="#c9d5dc">Chester</text>
+          <circle cx="232" cy="162" r="8" fill="#ffd59a"/><text x="160" y="140" font-size="14" fill="#ffd59a">Services</text>
+          <circle cx="40" cy="140" r="10" fill="#1f6f78" stroke="#fff" stroke-width="3"/><text x="10" y="115">Abergele</text>
+          <text x="40" y="240" font-size="13" fill="#c9d5dc">Not to scale</text>
+        </g>
+      </svg>
+    </div>
+    <h3 style="font-size:21px;margin:18px 0 10px">Places to stop</h3>
+    <ul class="stops">
+      <li style="--c:#ffd59a"><b>Going: Gateway services, Northop Hall</b><span>Westbound A55, CH7 6HB. Shell, McDonald's and the OK Diner, right as we cross into Wales.</span></li>
+      <li style="--c:#ffd59a"><b>Coming home: Northop Hall services</b><span>Eastbound A55, CH7 6HF, on the other side of the road. Starbucks, fuel and toilets.</span></li>
+      <li style="--c:#1f6f78"><b>Nearly there: Kinmel Park services</b><span>A55 between junctions 24A and 25, a few minutes from Abergele. Two coffee shops in the woods if anyone needs a last stop.</span></li>
+    </ul>
+    <p class="pbox" style="margin-top:16px;color:var(--ink)"><b>Parking:</b> all three are free, signposted from the A55. Two cars? Agree a stop at Gateway and arrive together.</p>
   </div>
 </div></section>
 
@@ -463,7 +554,7 @@ const inc=[
  ["Swallow Falls","The turnstile fee for everyone"],
  ["One meal out every day","The Harp on Tuesday, the Swallow Falls Inn on Wednesday, fish and chips in Conwy on Thursday, plus Tuesday's cream tea"],
  ["Every car park","Zip World, Conwy and anywhere else that charges"],
- ["The food shop too","Picnic and cottage meals from Tesco, crabbing kit and the T-shirts"]
+ ["Crabbing kit and T-shirts","Lines, buckets, bait and a shirt each"]
 ];
 $("inclist").innerHTML=inc.map(([b,s])=>`<li><b>${b}</b>${s}</li>`).join("");
 
@@ -471,7 +562,7 @@ $("inclist").innerHTML=inc.map(([b,s])=>`<li><b>${b}</b>${s}</li>`).join("");
 const P=[
  {id:"merton",cat:"castle",day:"all",when:"Our base, all week",name:"Merton, Groes Lwyd",
   about:"A renovated three-bedroom cottage in Abergele, hosted by Emily and rated 4.80 on Airbnb. Cosy rustic rooms, a dining table for six and a covered six-person hot tub in the garden, decorated with fairy lights.",
-  know:["Beds: two king-size and one large double","Self check-in with a lockbox from 3pm Tuesday; check out by 10am Friday","Bring toilet roll, hand soap, shampoo and bath towels (the listing says essentials aren't supplied). Bed linen, shower gel and a hairdryer are there","Washing machine, drying rack, dishwasher, oven, microwave, kettle, coffee, wine glasses, central heating, wifi and TV","Tesco Superstore is round the corner; Pensarn Beach and Gwrych Castle are about a 15-minute walk"],
+  know:["Beds: two king-size and one large double","Self check-in with a lockbox from 3pm Tuesday; check out by 10am Friday","Bring toilet roll, hand soap, shampoo and bath towels (the listing says essentials aren't supplied). Bed linen, shower gel and a hairdryer are there","Washing machine, drying rack, dishwasher, oven, microwave, kettle, coffee, wine glasses, central heating, wifi and TV","Pensarn Beach and the prom are about a 20-minute walk"],
   facts:[["Where","Groes Lwyd, Abergele (full address in the Airbnb booking)"],["Covered","Yes, all three nights"]],
   park:"Free, in the garage on the premises.",
   links:[["Map of Abergele",map("Abergele, Conwy")]]},
@@ -569,13 +660,24 @@ const icon={
  thu:'<svg viewBox="0 0 120 120"><g fill="#e2d6bd" stroke="#23303a" stroke-width="3"><rect x="14" y="40" width="70" height="40"/><rect x="10" y="26" width="18" height="54"/><rect x="70" y="26" width="18" height="54"/></g><path d="M0,86 h120 v34 H0Z" fill="#134b52"/><g transform="translate(86,96)" stroke="#23303a" stroke-width="3" fill="#d7263d"><path d="M-14,2 l-14,8 M-14,8 l-14,12 M14,2 l14,8 M14,8 l14,12" fill="none"/><circle cx="-22" cy="-14" r="6"/><circle cx="22" cy="-14" r="6"/><ellipse cx="0" cy="4" rx="18" ry="12"/></g></svg>',
  fri:'<svg viewBox="0 0 120 120"><path d="M0,90 Q40,50 120,80 V120 H0Z" fill="#3f7d3a"/><g fill="#e2d6bd" stroke="#23303a" stroke-width="3"><rect x="20" y="50" width="76" height="30"/><rect x="14" y="30" width="16" height="50"/><rect x="50" y="20" width="20" height="40"/><rect x="88" y="34" width="16" height="46"/></g><g fill="#23303a"><rect x="56" y="30" width="6" height="10" rx="3"/><rect x="34" y="62" width="6" height="10" rx="3"/><rect x="74" y="62" width="6" height="10" rx="3"/></g></svg>'
 };
+
+const reach=[["Gwrych Castle",5,"castle"],["Welsh Mountain Zoo",15,"animals"],["Conwy Quay",20,"seaside"],["Swallow Falls",40,"adv"],["Zip World (either)",40,"adv"]];
+document.getElementById("bars").innerHTML=reach.map(r=>`<div class="bar"><div>${r[0]}</div><div><span style="--c:var(--${r[2]});width:${r[1]/40*100}%">${r[1]} min</span></div></div>`).join("");
+const walks=[
+ ["1","min","St Michael's Church","The old parish church is reached by a footpath straight off Groes Lwyd. There's been a church on the site since the eighth century.","https://www.geograph.org.uk/photo/4445646","Photo of the path","castle"],
+ ["5","mins","Market Street and The Harp","The town centre: the Harp for Tuesday dinner, cafés, a chippy or two and the little shops.",null,null,"food"],
+ ["15","mins","Pentre Mawr Park","Abergele's biggest park, between the town and the sea. A quiet walled garden and sculptures for Grandmama and Bampy, a play area with a new inclusive roundabout and basket swing, a skate park, and two five-a-side pitches for the boys.","https://www.visitconwy.org.uk/things-to-do/pentre-mawr-park-p314191","Visit Conwy","adv"],
+ ["20","mins","Pensarn Beach and the prom","A shingle beach with a flat promenade, fine for wheelchairs and pushing bikes. The Wales Coast Path runs along it, and there are cafés, toilets and a seaside arcade. Pantri Bach is here.","https://www.visitconwy.org.uk/things-to-do/abergele-pensarn-beach-p293371","Visit Conwy","seaside"],
+ ["5","min drive","Coed y Gopa woods","The ancient woodland on the hill above town, once part of the Gwrych estate. Waymarked trails climb to Castell Cawr, a 2,000-year-old Iron Age hillfort, with views over the coast. Paths are steep and can be muddy, so it's one for walking boots.","https://www.woodlandtrust.org.uk/visiting-woods/woods/coed-y-gopa/","Woodland Trust","adv"]
+];
+document.getElementById("walks").innerHTML=walks.map(w=>`<li><b class="w" style="--c:var(--${w[6]})">${w[0]}<small>${w[1]}</small></b><h3>${w[2]}</h3><p>${w[3]}</p>${w[4]?`<a href="${w[4]}" target="_blank" rel="noopener">${w[5]} &#8599;</a>`:""}</li>`).join("");
 const pkShort={merton:"Free garage at the cottage",pantri:"Pensarn car park, LL22 7PP, free",harp:"Market Street car park, LL22 7AA, free (3 hours)",zipa:"On site, free with our booking",zipb:"On site, free with our booking",sfinn:"The inn's own car park, LL24 0DW",sfalls:"Stay in the inn's car park",zoo:"Free on site, LL28 5UY",quay:"Morfa Bach, LL32 8FZ, 24-hour ticket",archway:"Same Morfa Bach ticket",gwrych:"Castle car park, ticket bought online"};
 const days=[
  {k:"tue",col:"#e07b4f",num:"25",d:"Tuesday",h:"Arrive and settle in",items:[
   ["food","Early afternoon","Cream tea at Pantri Bach","A treat on Pensarn prom, a few minutes from the house, then a wander along the front.","pantri"],
   ["castle","From 3pm","Check in at Merton","Unpack, pick rooms, first go in the hot tub.","merton"],
   ["food","Evening","Our meal out: dinner at The Harp Inn","Historic pub five minutes away. Table booked.","harp"]],
-  tip:"No tickets, no timings. A Tesco shop on the way in sorts breakfasts, picnics and Wednesday's tea."},
+  tip:"No tickets, no timings. Just the cream tea, the keys and dinner."},
  {k:"wed",col:"#3f7d3a",num:"26",d:"Wednesday",h:"Zip lines and a waterfall",items:[
   ["adv","Leave about 9.15am","Zip lines: option A or B","Betws-y-Coed forest adventures, or Velocity at Penrhyn Quarry. Both about 40 minutes away.","zipa"],
   ["food","About 1pm","Our meal out: lunch at The Swallow Falls Inn","Directly opposite the falls. Table booked.","sfinn"],
@@ -618,7 +720,6 @@ const checks=[
  ["Gwrych Castle tickets plus one parking ticket","Fri 28 May, 10am"],
  ["Table for six at The Harp Inn","Tue 25 May, about 6.30pm"],
  ["Table for six at the Swallow Falls Inn","Wed 26 May, about 1pm"],
- ["Tesco shop on arrival","Breakfasts, two picnics and Wednesday's tea"],
  ["Check Conwy tide times and car park notices","The week before"],
  ["Download RingGo, just in case","For Zip World or Conwy if needed"],
  ["Print the T-shirts","Six white tees, front print"],
@@ -672,7 +773,7 @@ if(window.gsap&&window.ScrollTrigger&&!reduce){
   /* image reveals: clip-path wipe, scrubbed */
   gsap.utils.toArray(".reveal").forEach(el=>gsap.fromTo(el,{clipPath:"inset(12% 6% 12% 6% round 14px)"},{clipPath:"inset(0% 0% 0% 0% round 14px)",ease:"none",scrollTrigger:{trigger:el,start:"top 90%",end:"top 45%",scrub:true}}));
   /* cards rise a little as they arrive (they stay readable at all times) */
-  gsap.utils.toArray(".inc,.alts,.opts,.ptips").forEach(grp=>gsap.from(grp.children,{y:40,duration:.9,ease,stagger:.08,scrollTrigger:{trigger:grp,start:"top 85%"}}));
+  gsap.utils.toArray(".inc,.alts,.opts,.ptips,.why,.walks,.stops").forEach(grp=>gsap.from(grp.children,{y:40,duration:.9,ease,stagger:.08,scrollTrigger:{trigger:grp,start:"top 85%"}}));
 
   /* pinned sideways day strip on wide screens */
   gsap.matchMedia().add("(min-width: 900px)",()=>{
