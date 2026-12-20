@@ -124,7 +124,7 @@ nav a.home{font-family:"Archivo Black",sans-serif;font-weight:400;color:var(--re
     <p class="kick">Your Christmas present</p>
     <h2>Grandmama and Bampy, this one's on us</h2>
     <p class="big">£0 to pay</p>
-    <p class="lede">Robbie and Linz have it all covered: the cottage, every ticket, every meal out and every car park. Leave your purse and wallet in the car. Just bring yourselves, comfy shoes and something to wear in the hot tub.</p>
+    <p class="lede">Robbie and Linz have it all covered: the cottage, every ticket, every meal out, the food shop and every car park. Leave your purse and wallet in the car. Just bring yourselves, comfy shoes and something to wear in the hot tub.</p>
   </div>
   <div>
     <ul class="inc" id="inclist"></ul>
@@ -343,7 +343,7 @@ nav a.home{font-family:"Archivo Black",sans-serif;font-weight:400;color:var(--re
   <div class="scroll"><table class="ptable stack" id="ptable"><thead><tr><th>Where</th><th>Park at</th><th>Sat nav</th><th>Cost</th><th>Walk</th></tr></thead><tbody></tbody></table></div>
   <div class="ptips">
     <div><h3>Zip World: no ticket machines</h3><p>Their car parks are camera-run, and people who don't pay get fined. Parking is free when two or more adventures are booked together in one go, so that's how we'll book it. If anything goes wrong, pay at reception before leaving.</p></div>
-    <div><h3>Conwy: buy one ticket for the day</h3><p>We're in Conwy from lunch until after dinner. A 24-hour ticket at Morfa Bach, the big car park just outside the town walls, covers the lot, so there's no running back to feed the meter.</p></div>
+    <div><h3>Conwy: buy one ticket for the day</h3><p>We're in Conwy from the afternoon until after fish and chips. A 24-hour ticket at Morfa Bach, the big car park just outside the town walls, covers the lot, so there's no running back to feed the meter.</p></div>
     <div><h3>Gwrych: parking is part of the booking</h3><p>The castle wants one parking ticket per car added to the online booking. We'll do that when we buy the entry tickets, or walk up from the cottage in about 15 minutes.</p></div>
   </div>
   <p class="sowhat">So what: seven of the nine stops have free parking, and the two that charge (Conwy and Gwrych) are paid for by us, so Bampy never has to hunt for change.</p>
@@ -378,7 +378,7 @@ nav a.home{font-family:"Archivo Black",sans-serif;font-weight:400;color:var(--re
       <li><b>Mind the drop.</b> The quay wall is high, so sit or kneel rather than lean.</li>
       <li><b>Put them all back</b> gently at the water's edge, and take the lines home.</li>
     </ol>
-    <p class="pbox"><b>Parking:</b> Morfa Bach car park, LL32 8FZ, just outside the town walls by the castle. About a 5 to 10 minute walk to the quay. One 24-hour ticket (£8.50 in 2026) covers lunch, crabbing and dinner.</p>
+    <p class="pbox"><b>Parking:</b> Morfa Bach car park, LL32 8FZ, just outside the town walls by the castle. About a 5 to 10 minute walk to the quay. One 24-hour ticket (£8.50 in 2026) covers the crabbing and fish and chips.</p>
   </div>
   <div class="score">
     <h3>Biggest crab wins</h3>
@@ -461,9 +461,9 @@ const inc=[
  ["Welsh Mountain Zoo","Entry for all six of us"],
  ["Gwrych Castle","Entry tickets plus the parking ticket"],
  ["Swallow Falls","The turnstile fee for everyone"],
- ["Every meal out","Pensarn café, The Harp, the Swallow Falls Inn, The Galleon and Dylan's"],
+ ["One meal out every day","The Harp on Tuesday, the Swallow Falls Inn on Wednesday, fish and chips in Conwy on Thursday, plus Tuesday's cream tea"],
  ["Every car park","Zip World, Conwy and anywhere else that charges"],
- ["The crabbing kit","Lines, buckets and bacon, plus the T-shirts"]
+ ["The food shop too","Picnic and cottage meals from Tesco, crabbing kit and the T-shirts"]
 ];
 $("inclist").innerHTML=inc.map(([b,s])=>`<li><b>${b}</b>${s}</li>`).join("");
 
@@ -511,30 +511,25 @@ const P=[
   facts:[["Address","Holyhead Road (A5), Betws-y-Coed LL24 0DW"],["Drive","About 6 minutes from the village, 40 from the cottage"],["Covered","Yes, entry for everyone"]],
   park:"Use the Swallow Falls Inn car park opposite, where we'll have lunch. There's a little free roadside parking too, but it fills quickly.",
   links:[["Community council page","https://betws-y-coed-communitycouncil.org/amenities/swallow-falls"],["Visitor guide","https://walesguidebook.com/waterfalls/north-wales/swallow-falls/"]]},
- {id:"zoo",cat:"animals",day:"thu",when:"Thursday morning",name:"Welsh Mountain Zoo",
+ {id:"zoo",cat:"animals",day:"thu",when:"Thursday, morning and picnic lunch",name:"Welsh Mountain Zoo",
   about:"A conservation zoo on 37 acres of hillside above Colwyn Bay, opened in 1963 by naturalist Robert Jackson on an old Edwardian estate. Around 140 species live among the Flagstaff Gardens, with sweeping views over the bay and the Carneddau mountains.",
-  know:["Look out for snow leopards, penguins, red pandas and the lemurs in their new Madagascar home","The sea lions moved to other zoos in 2026, so they won't be there","Lots of slopes, steps and narrow paths. Benches and gardens along the way","Animal talks through the day, free wifi, cafés and a gift shop","Tickets are cheaper online: about £18 to £22 for adults and £14 to £18 for children (2026)"],
+  know:["Look out for snow leopards, penguins, red pandas and the lemurs in their new Madagascar home","The sea lions moved to other zoos in 2026, so they won't be there","Lots of slopes, steps and narrow paths. Benches and gardens along the way","Picnics welcome: picnic spots with views across the site, some under cover if it rains. Our own food can't go in the cafés, which is fine"
+   ,"Animal talks through the day, free wifi, cafés and a gift shop","Tickets are cheaper online: about £18 to £22 for adults and £14 to £18 for children (2026)"],
   facts:[["Address","Flagstaff Gardens, Colwyn Bay LL28 5UY"],["Phone","01492 532938"],["Drive","About 15 minutes"],["Covered","Yes, entry for all six"]],
   park:"Free on site. The central car park is just inside the entrance gate, with an overflow field next door on busy days. If you need a space close to the paths, tell the car park attendant at the gate.",
   links:[["Plan your visit","https://www.welshmountainzoo.org/plan-your-visit/"],["Tickets","https://www.welshmountainzoo.org/tickets/"],["Accessibility and map","https://www.welshmountainzoo.org/accessibility-statement/"]]},
- {id:"galleon",cat:"food",day:"thu",when:"Thursday lunch",name:"The Galleon Fish & Chips, Conwy",
-  about:"Conwy's best-known chippy, one street back from the quay inside the medieval town walls. Traditional fish and chips with a small menu, and seating upstairs.",
-  know:["You order at the counter, then sit in","Always busy, and it can queue at peak times","If we eat outside, watch the seagulls"],
-  facts:[["Address","2A High Street, Conwy LL32 8DB"],["Phone","01492 709408"],["Covered","Yes, lunch for everyone"]],
-  park:"Morfa Bach car park (see Conwy Quay below). One ticket covers the whole afternoon and evening in Conwy.",
-  links:[["Map",map("The Galleon Fish and Chips Conwy")]]},
  {id:"quay",cat:"seaside",day:"thu",when:"Thursday afternoon",name:"Conwy Quay and the crab-off",
   about:"The harbour below Conwy's 13th-century castle and walls, where families have dangled crab lines off the quay for generations. Right on the quay is the smallest house in Great Britain.",
-  know:["The lifeboat station shop sells crab lines, buckets and bait; there are toilets and a café on the quay","Best around high tide, so we'll check tide times the week before","The quay wall is high: sit or kneel, don't lean","Conwy Castle, the town walls and the Mussel Museum are all a few minutes' walk"],
+  know:["The lifeboat station shop sells crab lines, buckets and bait; there are toilets and a café on the quay","Best around high tide, so we'll check tide times the week before","The quay wall is high: sit or kneel, don't lean","Conwy Castle, the town walls and the Mussel Museum are all a few minutes' walk, and Archway for fish and chips is about 10 minutes away"],
   facts:[["Where","Lower Gate Street, by the harbour, Conwy"],["Covered","Yes, the crabbing kit"]],
-  park:"Morfa Bach car park, LL32 8FZ: 217 spaces, just outside the town walls by the castle (turn at the mini roundabout onto the B5106 Llanrwst Road and follow the signs). 2026 prices: 2 hours £3, 4 hours £5, 24 hours £8.50. We'll buy the 24-hour ticket. Closer but pricier: Vicarage Gardens, LL32 8LD, inside the walls, £4 for 2 hours, £7.50 for 4.",
+  park:"Morfa Bach car park, LL32 8FZ: 217 spaces, just outside the town walls by the castle (turn at the mini roundabout onto the B5106 Llanrwst Road and follow the signs). 2026 prices: 2 hours £3, 4 hours £5, 24 hours £8.50. We'll buy the 24-hour ticket so there's no clock-watching between crabbing and tea. Closer but pricier: Vicarage Gardens, LL32 8LD, inside the walls, £4 for 2 hours, £7.50 for 4.",
   links:[["Conwy car parks and prices (council)","https://www.conwy.gov.uk/en/Resident/Parking-Roads-and-Travel/Parking-and-Permits/Coach-and-Car-Parking/Pay-and-Display-Car-Parks/Conwy-Car-Parks.aspx"],["Map",map("Morfa Bach car park Conwy LL32 8FZ")]]},
- {id:"dylans",cat:"food",day:"thu",when:"Thursday dinner",name:"Dylan's, Conwy",
-  about:"One of five award-winning Dylan's restaurants in North Wales, celebrating local produce and seafood. The Conwy branch opened in September 2023 in a 1936 building on the site of the historic Harp Inn, a stone's throw from the quay.",
-  know:["The first-floor terrace looks out over Conwy Castle and St Mary's Church","Family friendly, with highchairs","Wheelchair accessible","We'll book a table for six"],
-  facts:[["Address","9 to 13 High Street, Conwy LL32 8DE"],["Phone","01492 702654"],["Open","Daily from 10am until about 10pm"],["Covered","Yes, dinner for everyone"]],
-  park:"No car park of its own. We'll still be on our 24-hour Morfa Bach ticket, about 5 minutes' walk away.",
-  links:[["Visit Conwy listing","https://www.visitconwy.org.uk/food-and-drink/dylans-restaurant-conwy-p471311"],["Map",map("Dylan's Conwy High Street")]]},
+ {id:"archway",cat:"food",day:"thu",when:"Thursday, early evening: our meal out",name:"Archway, Conwy",
+  about:"A long-established fish and chip restaurant and takeaway inside Conwy's medieval town walls, and a local favourite. It's licensed, serves evening meals and has its own toilets, so it's a proper sit-down tea after the crabbing.",
+  know:["Sit-in restaurant, with a takeaway counter too","Open every day, 11.30am to 9pm (2026 guide times)","Some disabled access","A short walk from the quay through the walled town"],
+  facts:[["Address","12 Bangor Road, Conwy LL32 8NH"],["Phone","01492 592458"],["Covered","Yes, tea for everyone"]],
+  park:"Still on our 24-hour Morfa Bach ticket from the afternoon, about 10 minutes' walk through the town.",
+  links:[["Visit Conwy listing","https://www.visitconwy.org.uk/food-and-drink/archway-restaurant-and-takeaway-p458991"],["Map",map("Archway fish and chips 12 Bangor Road Conwy")]]},
  {id:"gwrych",cat:"castle",day:"fri",when:"Friday morning",name:"Gwrych Castle",
   about:"A Gothic castle on the wooded hillside above Abergele, built in the 1800s in the spirit of the Romantic movement, with spectacular sea views. During the Second World War it sheltered Jewish refugee children of the Kindertransport, it's where ITV films I'm a Celebrity, and it's now undergoing a huge restoration.",
   know:["Open 10am to 5pm, last entry 4pm","A self-guided route with information signs, plus a leaflet and QR code tour","Picnics welcome on the East Lawn; shops in the Visitor Centre and the Coach House Courtyard","Many paths aren't suitable for wheelchairs, pushchairs or mobility scooters","2026 guide prices: adults £11.50, over-65s £10.20, children £6.50 to £7.50"],
@@ -562,7 +557,7 @@ const PK=[
  ["Zip World Penrhyn Quarry","Wed, option B","Car park outside check-in","LL57 4YG","free","Free with our booking","1 minute"],
  ["Swallow Falls Inn and the falls","Wed lunch","The inn's own car park","LL24 0DW","free","Free for diners","Across the road"],
  ["Welsh Mountain Zoo","Thu morning","Central car park inside the gate","LL28 5UY","free","Free","At the entrance"],
- ["Conwy: Galleon, quay, Dylan's","Thu afternoon and evening","Morfa Bach car park","LL32 8FZ","paid","£8.50 for 24 hours","5 to 10 minutes"],
+ ["Conwy: the quay and Archway","Thu afternoon and tea","Morfa Bach car park","LL32 8FZ","paid","£8.50 for 24 hours","5 to 10 minutes"],
  ["Gwrych Castle","Fri morning","Castle car park","LL22 8ET","paid","Parking ticket bought online","300m uphill"]
 ];
 $("ptable").tBodies[0].innerHTML=PK.map(([w,d,a,pc,t,c,wk])=>`<tr><td>${w}<span class="sub">${d}</span></td><td>${a}</td><td>${pc}</td><td><span class="${t}">${t==="free"?"Free":"Pay"}</span> ${c}</td><td>${wk}</td></tr>`).join("");
@@ -574,29 +569,28 @@ const icon={
  thu:'<svg viewBox="0 0 120 120"><g fill="#e2d6bd" stroke="#23303a" stroke-width="3"><rect x="14" y="40" width="70" height="40"/><rect x="10" y="26" width="18" height="54"/><rect x="70" y="26" width="18" height="54"/></g><path d="M0,86 h120 v34 H0Z" fill="#134b52"/><g transform="translate(86,96)" stroke="#23303a" stroke-width="3" fill="#d7263d"><path d="M-14,2 l-14,8 M-14,8 l-14,12 M14,2 l14,8 M14,8 l14,12" fill="none"/><circle cx="-22" cy="-14" r="6"/><circle cx="22" cy="-14" r="6"/><ellipse cx="0" cy="4" rx="18" ry="12"/></g></svg>',
  fri:'<svg viewBox="0 0 120 120"><path d="M0,90 Q40,50 120,80 V120 H0Z" fill="#3f7d3a"/><g fill="#e2d6bd" stroke="#23303a" stroke-width="3"><rect x="20" y="50" width="76" height="30"/><rect x="14" y="30" width="16" height="50"/><rect x="50" y="20" width="20" height="40"/><rect x="88" y="34" width="16" height="46"/></g><g fill="#23303a"><rect x="56" y="30" width="6" height="10" rx="3"/><rect x="34" y="62" width="6" height="10" rx="3"/><rect x="74" y="62" width="6" height="10" rx="3"/></g></svg>'
 };
-const pkShort={merton:"Free garage at the cottage",pantri:"Pensarn car park, LL22 7PP, free",harp:"Market Street car park, LL22 7AA, free (3 hours)",zipa:"On site, free with our booking",zipb:"On site, free with our booking",sfinn:"The inn's own car park, LL24 0DW",sfalls:"Stay in the inn's car park",zoo:"Free on site, LL28 5UY",galleon:"Morfa Bach, LL32 8FZ, 24-hour ticket",quay:"Same Morfa Bach ticket",dylans:"Same Morfa Bach ticket",gwrych:"Castle car park, ticket bought online"};
+const pkShort={merton:"Free garage at the cottage",pantri:"Pensarn car park, LL22 7PP, free",harp:"Market Street car park, LL22 7AA, free (3 hours)",zipa:"On site, free with our booking",zipb:"On site, free with our booking",sfinn:"The inn's own car park, LL24 0DW",sfalls:"Stay in the inn's car park",zoo:"Free on site, LL28 5UY",quay:"Morfa Bach, LL32 8FZ, 24-hour ticket",archway:"Same Morfa Bach ticket",gwrych:"Castle car park, ticket bought online"};
 const days=[
  {k:"tue",col:"#e07b4f",num:"25",d:"Tuesday",h:"Arrive and settle in",items:[
-  ["food","Around 12pm","Lunch or a cream tea at Pantri Bach","On the prom at Pensarn beach, a few minutes from the house. Then a wander along the front.","pantri"],
+  ["food","Early afternoon","Cream tea at Pantri Bach","A treat on Pensarn prom, a few minutes from the house, then a wander along the front.","pantri"],
   ["castle","From 3pm","Check in at Merton","Unpack, pick rooms, first go in the hot tub.","merton"],
-  ["food","Evening","Dinner at The Harp Inn, Abergele","Historic pub five minutes away. Table booked.","harp"]],
-  tip:"No tickets, no timings. If the sun's out, the 15-minute walk to the beach is enough."},
+  ["food","Evening","Our meal out: dinner at The Harp Inn","Historic pub five minutes away. Table booked.","harp"]],
+  tip:"No tickets, no timings. A Tesco shop on the way in sorts breakfasts, picnics and Wednesday's tea."},
  {k:"wed",col:"#3f7d3a",num:"26",d:"Wednesday",h:"Zip lines and a waterfall",items:[
   ["adv","Leave about 9.15am","Zip lines: option A or B","Betws-y-Coed forest adventures, or Velocity at Penrhyn Quarry. Both about 40 minutes away.","zipa"],
-  ["food","About 1pm","Lunch at The Swallow Falls Inn","Directly opposite the falls. Table booked.","sfinn"],
+  ["food","About 1pm","Our meal out: lunch at The Swallow Falls Inn","Directly opposite the falls. Table booked.","sfinn"],
   ["adv","After lunch","Swallow Falls","Across the road from the inn. A couple of minutes' walk to the viewpoints.","sfalls"],
-  ["food","Evening","Chippy tea and hot tub","Low-key night at the cottage.",null]],
+  ["castle","Evening","Tea at the cottage and the hot tub","A light home-cooked tea after a big lunch.","merton"]],
   tip:"Option B comes back to the falls along the A5 through the Ogwen Valley, one of the best drives in Wales."},
- {k:"thu",col:"#1f6f78",num:"27",d:"Thursday",h:"Animals, crabs and Conwy",items:[
-  ["animals","10am to 1pm","Welsh Mountain Zoo, Colwyn Bay","Snow leopards, penguins, red pandas and sea views. About 15 minutes away.","zoo"],
-  ["food","Lunch","Fish and chips at The Galleon, Conwy","Sit-in fish and chips near the quay.","galleon"],
+ {k:"thu",col:"#1f6f78",num:"27",d:"Thursday",h:"Animals, crabs and chips",items:[
+  ["animals","10am to about 2pm","Welsh Mountain Zoo, with a picnic","Snow leopards, penguins and red pandas, and our own picnic at one of the zoo's picnic spots with views over the bay.","zoo"],
   ["seaside","Afternoon","Crabbing on Conwy Quay","The crab-off, then the smallest house in Britain and the castle walls.","quay"],
-  ["food","Evening","Dinner at Dylan's, Conwy","Castle views from upstairs. Table booked.","dylans"]],
-  tip:"If high tide is in the morning, flip it: Conwy and crabbing first, zoo after lunch."},
+  ["food","Early evening","Our meal out: fish and chips at Archway","Sit-in fish and chips inside the town walls, after the crabbing.","archway"]],
+  tip:"If high tide is in the morning, flip it: crabbing first, then a picnic and the zoo in the afternoon, and chips on the way home."},
  {k:"fri",col:"#23303a",num:"28",d:"Friday",h:"A castle, then home",items:[
   ["castle","By 10am","Pack up and check out","Self check-out, keys back in the lockbox.","merton"],
   ["castle","10am to 12pm","Gwrych Castle","The I'm a Celebrity castle, five minutes up the road.","gwrych"],
-  ["food","Around 12pm","Head for home","Picnic on Gwrych's lawn first, or stop on the way.",null]],
+  ["food","Around 12pm","Picnic, then home","Leftovers on Gwrych's East Lawn before the drive.",null]],
   tip:"Gwrych opens 10am with last entry 4pm, so there's no rush if the morning drags."}
 ];
 $("days").innerHTML=days.map(x=>`<article class="day"><header style="background:${x.col}"><div><span class="num">${x.num}</span><small>${x.d} ${x.num} May</small><h3>${x.h}</h3></div>${icon[x.k]}</header><ol>${x.items.map(([c,t,n,d,id])=>`<li style="--c:${cats[c][1]}"><div class="t">${t}</div><div class="n">${n}</div><div class="d">${d}${id?` <a class="more" href="#p-${id}">More</a>`:""}</div>${id?`<div class="pk"><b>P</b>${pkShort[id]}</div>`:""}</li>`).join("")}</ol><p class="tip">${x.tip}</p></article>`).join("");
@@ -624,7 +618,7 @@ const checks=[
  ["Gwrych Castle tickets plus one parking ticket","Fri 28 May, 10am"],
  ["Table for six at The Harp Inn","Tue 25 May, about 6.30pm"],
  ["Table for six at the Swallow Falls Inn","Wed 26 May, about 1pm"],
- ["Table for six at Dylan's Conwy","Thu 27 May, evening"],
+ ["Tesco shop on arrival","Breakfasts, two picnics and Wednesday's tea"],
  ["Check Conwy tide times and car park notices","The week before"],
  ["Download RingGo, just in case","For Zip World or Conwy if needed"],
  ["Print the T-shirts","Six white tees, front print"],
