@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grandmama and Bampy's Wales</title>
-<meta name="claude:search" content="An animated family holiday gift website for four days on the North Wales coast in May 2027, styled like a retro travel poster. It opens on an illustrated coastline with a castle, zip wire and sea, then covers the cottage, a day-by-day plan in a sideways-scrolling strip, a detailed place guide with links, parking for every stop, a zip line comparison, a crabbing scoreboard, matching family T-shirt artwork and a booking checklist.">
+<meta name="claude:search" content="An animated family holiday gift website for four days on the North Wales coast in June 2027, styled like a retro travel poster. It opens on an illustrated coastline with a castle, zip wire and sea, then covers the cottage, a day-by-day plan in a sideways-scrolling strip, a detailed place guide with links, parking for every stop, a zip line comparison, a crabbing scoreboard, matching family T-shirt artwork and a booking checklist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
@@ -96,7 +96,7 @@ nav a.home{font-family:"Archivo Black",sans-serif;font-weight:400;color:var(--re
     <p class="pre">Merry Christmas, Grandmama and Bampy</p>
     <h1 id="h1"><span class="s1">Grandmama &amp; Bampy's</span><span class="s2">Wales</span></h1>
     <p class="sub">Four days on the North Wales coast, all six of us together. Zip lines, a waterfall, a zoo, a crab-off and a hot tub every night. You won't pay for a thing.</p>
-    <div class="chips"><b>Tue 25 to Fri 28 May 2027</b><b>Merton, Abergele</b></div>
+    <div class="chips"><b>Tue 1 to Fri 4 June 2027</b><b>Merton, Abergele</b></div>
     <div class="cta"><a class="btn" href="#plan">See the plan <span aria-hidden="true">&#8595;</span></a><a class="btn ghost" href="#parking">Parking, for Bampy</a></div>
   </div>
   <div class="cue" aria-hidden="true">Scroll for the trip</div>
@@ -178,8 +178,8 @@ nav a.home{font-family:"Archivo Black",sans-serif;font-weight:400;color:var(--re
     <h2>Merton, Abergele</h2>
     <p class="lede">A renovated three-bedroom cottage, hosted by Emily and rated 4.80 on Airbnb. Guests keep mentioning the hot tub, the beds and the care that's gone into it.</p>
     <div class="facts">
-      <div><b>3pm</b><small>Check in, Tue 25 May (self check-in, lockbox)</small></div>
-      <div><b>10am</b><small>Check out, Fri 28 May</small></div>
+      <div><b>3pm</b><small>Check in, Tue 1 June (self check-in, lockbox)</small></div>
+      <div><b>10am</b><small>Check out, Fri 4 June</small></div>
       <div><b>3 bedrooms</b><small>2 king, 1 large double</small></div>
       <div><b>6-person</b><small>Covered hot tub in the garden</small></div>
       <div><b>20 min walk</b><small>Pensarn Beach and the prom</small></div>
@@ -532,7 +532,7 @@ footer b{font-family:"Archivo Black",sans-serif;font-weight:400;color:#fff;font-
   <p class="lede">Everything Robbie books and pays for before we go. Ticks are remembered on this device only.</p>
   <ul class="checks" id="checks"></ul>
 </div></section>
-<footer><div class="wrap"><b>Grandmama and Bampy's Wales, May 2027</b>A Christmas present from Robbie, Linz, Jesse and Casper, 2026. Prices and times are 2026 guides from each place's own website or the local council. Cottage photos from the Merton listing. <a href="#top">Back to the top</a></div></footer>
+<footer><div class="wrap"><b>Grandmama and Bampy's Wales, June 2027</b>A Christmas present from Robbie, Linz, Jesse and Casper, 2026. Prices and times are 2026 guides from each place's own website or the local council. Cottage photos from the Merton listing. <a href="#top">Back to the top</a></div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -547,7 +547,7 @@ $("legend").innerHTML=Object.values(cats).map(([n,c])=>`<span><i style="backgrou
 
 /* ---------- what's included ---------- */
 const inc=[
- ["Three nights at Merton","The whole cottage, Tue 25 to Fri 28 May, hot tub included"],
+ ["Three nights at Merton","The whole cottage, Tue 1 to Fri 4 June, hot tub included"],
  ["Zip World, either option","Every adventure booked, for everyone who wants a go"],
  ["Welsh Mountain Zoo","Entry for all six of us"],
  ["Gwrych Castle","Entry tickets plus the parking ticket"],
@@ -628,7 +628,7 @@ const P=[
   park:"An all-weather car park in front of the castle: drive past Manorafon Farm and the golf club for about half a mile. One parking ticket per car is added to the online booking, so we'll buy it with the entry tickets. From the car park it's about 300m uphill to the courtyard.",
   links:[["Visiting Gwrych","https://www.gwrychcastle.co.uk/visit/"],["Tickets","https://gwrychcastle.digitickets.co.uk/event-tickets/33632"],["FAQs","https://www.gwrychcastle.co.uk/faqs/"]]}
 ];
-const dayNames={tue:"Tue 25",wed:"Wed 26",thu:"Thu 27",fri:"Fri 28"};
+const dayNames={tue:"Tue 1",wed:"Wed 2",thu:"Thu 3",fri:"Fri 4"};
 const byId=Object.fromEntries(P.map(p=>[p.id,p]));
 const card=p=>`<article class="pc" id="p-${p.id}" data-day="${p.day}" data-cat="${p.cat}" style="--c:${cats[p.cat][1]}"><div class="top"><div class="when">${p.when}</div><h3>${p.name}</h3><p class="about">${p.about}</p><ul>${p.know.map(k=>`<li>${k}</li>`).join("")}</ul></div><dl class="facts2">${p.facts.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl><p class="pbox"><b>Parking:</b> ${p.park}</p><div class="links">${p.links.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`).join("")}</div></article>`;
 $("placelist").innerHTML=P.map(card).join("");
@@ -673,29 +673,29 @@ const walks=[
 document.getElementById("walks").innerHTML=walks.map(w=>`<li><b class="w" style="--c:var(--${w[6]})">${w[0]}<small>${w[1]}</small></b><h3>${w[2]}</h3><p>${w[3]}</p>${w[4]?`<a href="${w[4]}" target="_blank" rel="noopener">${w[5]} &#8599;</a>`:""}</li>`).join("");
 const pkShort={merton:"Free garage at the cottage",pantri:"Pensarn car park, LL22 7PP, free",harp:"Market Street car park, LL22 7AA, free (3 hours)",zipa:"On site, free with our booking",zipb:"On site, free with our booking",sfinn:"The inn's own car park, LL24 0DW",sfalls:"Stay in the inn's car park",zoo:"Free on site, LL28 5UY",quay:"Morfa Bach, LL32 8FZ, 24-hour ticket",archway:"Same Morfa Bach ticket",gwrych:"Castle car park, ticket bought online"};
 const days=[
- {k:"tue",col:"#e07b4f",num:"25",d:"Tuesday",h:"Arrive and settle in",items:[
+ {k:"tue",col:"#e07b4f",num:"1",d:"Tuesday",h:"Arrive and settle in",items:[
   ["food","Early afternoon","Cream tea at Pantri Bach","A treat on Pensarn prom, a few minutes from the house, then a wander along the front.","pantri"],
   ["castle","From 3pm","Check in at Merton","Unpack, pick rooms, first go in the hot tub.","merton"],
   ["food","Evening","Our meal out: dinner at The Harp Inn","Historic pub five minutes away. Table booked.","harp"]],
   tip:"No tickets, no timings. Just the cream tea, the keys and dinner."},
- {k:"wed",col:"#3f7d3a",num:"26",d:"Wednesday",h:"Zip lines and a waterfall",items:[
+ {k:"wed",col:"#3f7d3a",num:"2",d:"Wednesday",h:"Zip lines and a waterfall",items:[
   ["adv","Leave about 9.15am","Zip lines: option A or B","Betws-y-Coed forest adventures, or Velocity at Penrhyn Quarry. Both about 40 minutes away.","zipa"],
   ["food","About 1pm","Our meal out: lunch at The Swallow Falls Inn","Directly opposite the falls. Table booked.","sfinn"],
   ["adv","After lunch","Swallow Falls","Across the road from the inn. A couple of minutes' walk to the viewpoints.","sfalls"],
   ["castle","Evening","Tea at the cottage and the hot tub","A light home-cooked tea after a big lunch.","merton"]],
   tip:"Option B comes back to the falls along the A5 through the Ogwen Valley, one of the best drives in Wales."},
- {k:"thu",col:"#1f6f78",num:"27",d:"Thursday",h:"Animals, crabs and chips",items:[
+ {k:"thu",col:"#1f6f78",num:"3",d:"Thursday",h:"Animals, crabs and chips",items:[
   ["animals","10am to about 2pm","Welsh Mountain Zoo, with a picnic","Snow leopards, penguins and red pandas, and our own picnic at one of the zoo's picnic spots with views over the bay.","zoo"],
   ["seaside","Afternoon","Crabbing on Conwy Quay","The crab-off, then the smallest house in Britain and the castle walls.","quay"],
   ["food","Early evening","Our meal out: fish and chips at Archway","Sit-in fish and chips inside the town walls, after the crabbing.","archway"]],
   tip:"If high tide is in the morning, flip it: crabbing first, then a picnic and the zoo in the afternoon, and chips on the way home."},
- {k:"fri",col:"#23303a",num:"28",d:"Friday",h:"A castle, then home",items:[
+ {k:"fri",col:"#23303a",num:"4",d:"Friday",h:"A castle, then home",items:[
   ["castle","By 10am","Pack up and check out","Self check-out, keys back in the lockbox.","merton"],
   ["castle","10am to 12pm","Gwrych Castle","The I'm a Celebrity castle, five minutes up the road.","gwrych"],
   ["food","Around 12pm","Picnic, then home","Leftovers on Gwrych's East Lawn before the drive.",null]],
   tip:"Gwrych opens 10am with last entry 4pm, so there's no rush if the morning drags."}
 ];
-$("days").innerHTML=days.map(x=>`<article class="day"><header style="background:${x.col}"><div><span class="num">${x.num}</span><small>${x.d} ${x.num} May</small><h3>${x.h}</h3></div>${icon[x.k]}</header><ol>${x.items.map(([c,t,n,d,id])=>`<li style="--c:${cats[c][1]}"><div class="t">${t}</div><div class="n">${n}</div><div class="d">${d}${id?` <a class="more" href="#p-${id}">More</a>`:""}</div>${id?`<div class="pk"><b>P</b>${pkShort[id]}</div>`:""}</li>`).join("")}</ol><p class="tip">${x.tip}</p></article>`).join("");
+$("days").innerHTML=days.map(x=>`<article class="day"><header style="background:${x.col}"><div><span class="num">${x.num}</span><small>${x.d} ${x.num} June</small><h3>${x.h}</h3></div>${icon[x.k]}</header><ol>${x.items.map(([c,t,n,d,id])=>`<li style="--c:${cats[c][1]}"><div class="t">${t}</div><div class="n">${n}</div><div class="d">${d}${id?` <a class="more" href="#p-${id}">More</a>`:""}</div>${id?`<div class="pk"><b>P</b>${pkShort[id]}</div>`:""}</li>`).join("")}</ol><p class="tip">${x.tip}</p></article>`).join("");
 
 /* ---------- swaps ---------- */
 const alts=[
@@ -715,11 +715,11 @@ $("scores").addEventListener("input",e=>{store[e.target.id]=e.target.value;save(
 
 /* ---------- checklist ---------- */
 const checks=[
- ["Choose and book the zip line, Wed 26 May","Two or more adventures in one booking, so parking is free"],
+ ["Choose and book the zip line, Wed 2 June","Two or more adventures in one booking, so parking is free"],
  ["Welsh Mountain Zoo tickets","Online, cheaper than the gate"],
- ["Gwrych Castle tickets plus one parking ticket","Fri 28 May, 10am"],
- ["Table for six at The Harp Inn","Tue 25 May, about 6.30pm"],
- ["Table for six at the Swallow Falls Inn","Wed 26 May, about 1pm"],
+ ["Gwrych Castle tickets plus one parking ticket","Fri 4 June, 10am"],
+ ["Table for six at The Harp Inn","Tue 1 June, about 6.30pm"],
+ ["Table for six at the Swallow Falls Inn","Wed 2 June, about 1pm"],
  ["Check Conwy tide times and car park notices","The week before"],
  ["Download RingGo, just in case","For Zip World or Conwy if needed"],
  ["Print the T-shirts","Six white tees, front print"],
